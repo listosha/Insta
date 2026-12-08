@@ -4735,13 +4735,14 @@
     "time": "12:00",
     "timezone": "Europe/Moscow",
     "text": "В маммографии всё чисто. А строчкой выше: «кальцинаты в стенках артерий».\n\nЕё пропускают почти все. Зря: с такими кальцинатами сердечно-сосудистые события случаются примерно в 1,8 раза чаще. Кальций откладывается в мышечном слое мелких артерий, и в других сосудах тот же процесс обычно идёт параллельно.\n\nС этой строчкой - к терапевту. Что проверить - в первом комментарии 👇",
-    "status": "pending",
+    "status": "published",
     "src": "razbor-kalcinaty-arteriy-grudi",
     "reply": "Разбор «Кальцинаты артерий груди» целиком в приложении:\nhttps://app.listoshenkov.ru/?startapp=note_kalcinaty-arteriy-grudi__thr",
-    "thread_id": null,
-    "published_at": null,
-    "reply_id": null,
-    "reply_status": null
+    "thread_id": "18151214440601247",
+    "published_at": "2026-12-08T12:01:19.222767+03:00",
+    "reply_id": "18146788930720113",
+    "reply_status": "published",
+    "permalink": "https://www.threads.com/@listosh.a/post/Dgrols1lsBQ"
   },
   {
     "id": 335,
